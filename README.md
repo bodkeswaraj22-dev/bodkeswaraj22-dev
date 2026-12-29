@@ -14,4 +14,4 @@ Fusion 360 · KK2 flight controller · FDM and resin 3D printing · GitHub Deskt
 
 ## Certificates
 
-- Google Gemini Certified Student (December 2026)
+- Google Gemini Certified Student (December 2026): [View certificate](https://github.com/bodkeswaraj22-dev/bodkeswaraj22-dev/blob/main/swaraj_bodke_gemini_certificate.pdf)
