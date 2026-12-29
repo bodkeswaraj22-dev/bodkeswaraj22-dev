@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Swaraj Bodke
 
-<!--
-**bodkeswaraj22-dev/bodkeswaraj22-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Electronics and Telecommunication student at Pimpri Chinchwad Polytechnic, Pune. I like building hardware, designing parts for 3D printing and learning how to use AI well.
 
-Here are some ideas to get you started:
+## What I'm working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Quadcopter:** a self-built drone on a KK2 flight controller. After several test runs, I'm working on making it stable.
+- **3D design and printing:** designing parts in Fusion 360. I've used Bambu Lab, Creality and resin printers.
+- **AI:** next up is the Elements of AI course.
+
+## Tools
+
+Fusion 360 · KK2 flight controller · FDM and resin 3D printing · GitHub Desktop
+
+## Certificates
+
+- Google Gemini Certified Student (December 2026)
